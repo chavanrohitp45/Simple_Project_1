@@ -1,0 +1,179 @@
+
+.app-container {
+  min-height: 100vh;
+  background: #f4f6fb;
+}
+
+.header {
+  height: 65px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 7%;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.status {
+  color: #16a34a;
+  font-size: 13px;
+}
+
+.main-content {
+  max-width: 950px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+.upload-section,
+.chat-section {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+}
+
+h2 {
+  margin-top: 0;
+  color: #1f2937;
+}
+
+.upload-section > p {
+  color: #6b7280;
+}
+
+.upload-box {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  padding: 11px 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+.file-name,
+.upload-message {
+  font-size: 14px;
+  color: #2563eb;
+  margin-top: 15px;
+  overflow-wrap: anywhere;
+}
+
+.chat-box {
+  height: 400px;
+  overflow-y: auto;
+  border: 1px solid #e5e7eb;
+  border-radius: 9px;
+  padding: 20px;
+  margin: 20px 0;
+}
+
+.welcome-message {
+  text-align: center;
+  margin-top: 120px;
+  color: #6b7280;
+}
+
+.message {
+  padding: 14px;
+  border-radius: 9px;
+  margin-bottom: 15px;
+  max-width: 85%;
+  overflow-wrap: anywhere;
+}
+
+.message p {
+  white-space: pre-wrap;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+.message.user {
+  background: #dbeafe;
+  margin-left: auto;
+}
+
+.message.assistant {
+  background: #f3f4f6;
+  margin-right: auto;
+}
+
+.sources {
+  margin-top: 15px;
+  font-size: 13px;
+}
+
+.sources summary {
+  cursor: pointer;
+  color: #2563eb;
+}
+
+.source-item {
+  padding: 10px;
+  margin-top: 10px;
+  background: white;
+  border-radius: 6px;
+}
+
+.chat-input {
+  display: flex;
+  gap: 10px;
+}
+
+.chat-input input {
+  flex: 1;
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  outline: none;
+}
+
+.chat-input input:focus {
+  border-color: #2563eb;
+}
+
+@media (max-width: 600px) {
+  .header {
+    padding: 0 15px;
+  }
+
+  .upload-box {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .chat-box {
+    height: 350px;
+    padding: 12px;
+  }
+
+  .message {
+    max-width: 95%;
+  }
+}
